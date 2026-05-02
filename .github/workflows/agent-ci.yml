@@ -11,4 +11,6 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install openai
-      - run: python -m py_compile examples/*.py
+      - run: python -m py_compile examples/01_dev_agent.py
+      - run: python -m py_compile examples/02_project_builder.py
+      - run: python -m py_compile examples/03_multi_agent_workflow.py
